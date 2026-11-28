@@ -1,0 +1,17 @@
+.booking-details{flex:1;min-width:0}
+.booking-details small{display:block;color:#7b887f;font-size:12px;line-height:1.55;margin-top:4px;overflow-wrap:anywhere}
+.booking-location{display:grid;gap:10px;margin-top:12px;max-width:520px}
+.booking-location>strong{display:flex;align-items:center;gap:6px;color:#28724c;font-size:13px}
+.booking-location .location-map{border-radius:10px}
+.booking-location-picker{display:grid;gap:8px}
+.booking-location-picker>strong{font-size:14px}
+.booking-location-picker>p{margin:0;color:#718078;font-size:12px;line-height:1.5}
+.booking-location-picker>small{color:#28724c}
+.location-consent{display:flex;align-items:flex-start;gap:9px;font-size:12px;line-height:1.5;color:#53645a}
+.location-consent input{margin-top:3px;flex:none}
+.worker-booking-row,.customer-booking-row{align-items:flex-start}
+.worker-booking-row>.status,.customer-booking-row>.status{flex:none}
+.worker-booking-row>.btn{flex:none}
+.worker-booking-row>.reject-work{color:#a53636;border-color:#e8caca}
+.status.rejected{background:#fbe9e9;color:#a53636}
+@media(max-width:650px){.worker-booking-row,.customer-booking-row{flex-wrap:wrap}.booking-details{flex-basis:calc(100% - 52px)}.worker-booking-row>.status,.customer-booking-row>.status{margin-left:48px}.worker-booking-row>.btn{margin-left:48px}}

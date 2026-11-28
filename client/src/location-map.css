@@ -1,0 +1,12 @@
+.location-map-wrap{position:relative}
+.location-map-current{position:absolute;z-index:500;top:12px;right:12px;background:#fff}
+.location-map{width:100%;overflow:hidden;border:1px solid #dfe8e1;border-radius:14px;z-index:0}
+.location-map-canvas{width:100%;height:100%}
+.map-coordinates{display:block;color:#718078;margin-top:8px}
+.nearby-panel{background:#fff;border:1px solid #e8ede9;border-radius:18px;padding:20px;margin:22px 0}
+.nearby-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.nearby-heading h2{display:flex;align-items:center;gap:8px;font-size:18px;margin:0 0 6px}
+.nearby-heading h2 svg{color:#36835b}
+.nearby-heading p{color:#75827a;font-size:13px;margin:0}
+.nearby-distance{color:#36835b;font-size:12px;font-weight:700;margin:8px 0 0}
+@media(max-width:650px){.nearby-panel{padding:14px}.nearby-heading{align-items:flex-start;flex-direction:column}}

@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const bookingSchema = new mongoose.Schema({customer:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},worker:{type:mongoose.Schema.Types.ObjectId,ref:'Worker',required:true},date:{type:String,required:true},time:{type:String,required:true},note:String,serviceLocation:{latitude:{type:Number,min:-90,max:90},longitude:{type:Number,min:-180,max:180},sharedAt:{type:Date,default:Date.now}},status:{type:String,enum:['pending','accepted','completed','cancelled','rejected'],default:'pending'}},{timestamps:true});
+export default mongoose.model('Booking',bookingSchema);

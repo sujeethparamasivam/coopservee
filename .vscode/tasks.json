@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run CoopServe",
+			"type": "shell",
+			"command": "npm run install:all ; npm run dev",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run CoopServe API",
+			"type": "shell",
+			"command": "npm run dev --prefix server",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

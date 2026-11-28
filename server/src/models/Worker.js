@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const workerSchema = new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},email:{type:String,required:true,lowercase:true,trim:true},name:{type:String,required:true},profession:{type:String,required:true},location:{type:String,required:true},latitude:{type:Number,min:-90,max:90},longitude:{type:Number,min:-180,max:180},phone:String,price:{type:Number,default:0},experience:{type:Number,default:0},about:String,tags:[String],image:String,rating:{type:Number,default:4.8},reviews:{type:Number,default:0},verified:{type:Boolean,default:false},status:{type:String,default:'pending'}},{timestamps:true});
+export default mongoose.model('Worker',workerSchema);
