@@ -30,6 +30,14 @@ Install Node.js LTS (includes npm), VS Code, and (optional but needed for persis
 
 The API runs at `http://localhost:5000`. Health check: `http://localhost:5000/api/health`.
 
+## Deploy on Render
+1. Push this repository to GitHub and create a MongoDB Atlas database.
+2. In Render, choose **New → Blueprint** and select the repository. Render reads `render.yaml` to build the client and run the API as one web service.
+3. When prompted, set `MONGODB_URI` to the Atlas connection string. Render generates `JWT_SECRET` automatically.
+4. Ensure the Atlas network access list permits connections from the Render service, then deploy. Open the Render service URL; check `/api/health` to confirm the API and database connection.
+
+The frontend and API share the same Render URL. The service uses Render's `PORT` automatically. Keep the database URI and signing secret in Render environment variables; do not commit them to the repository.
+
 ## Features included
 - Home page, responsive navigation, service categories and featured professionals
 - Search and filter the worker directory, choose a map location, and find pinned workers within 15 km
